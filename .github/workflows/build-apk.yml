@@ -22,7 +22,6 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-
       - name: Install Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
@@ -41,4 +40,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: Mailas-Lechon-Booking-APK
-         path: source/MailasLechonAndroid_Project/app/build/outputs/apk/debug/app-debug.apk
+          path: source/MailasLechonAndroid_Project/app/build/outputs/apk/debug/app-debug.apk
