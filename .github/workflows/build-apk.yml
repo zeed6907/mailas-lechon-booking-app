@@ -31,14 +31,14 @@ jobs:
       - name: Extract Android project
         run: |
           unzip -o MailasLechonAndroid_Project.zip -d source
-          ls -la source/MailasLechonAndroid
+          ls -la source/MailasLechonAndroid_Project
 
       - name: Build APK
-        working-directory: source/MailasLechonAndroid
+        working-directory: source/MailasLechonAndroid_Project
         run: gradle assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: Mailas-Lechon-Booking-APK
-          path: source/MailasLechonAndroid/app/build/outputs/apk/debug/app-debug.apk
+         path: source/MailasLechonAndroid_Project/app/build/outputs/apk/debug/app-debug.apk
